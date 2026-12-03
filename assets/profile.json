@@ -1,0 +1,158 @@
+{
+  "name": "Nadia Petrova",
+  "title": "Senior Data Engineer",
+  "location": "Berlin, Germany",
+  "email": "nadia@nordwind.dev",
+  "github": "https://github.com/nadiapetrova",
+  "linkedin": "https://www.linkedin.com/in/nadia-petrova",
+  "summary": "Data engineer with over seven years of experience designing streaming data platforms and analytics pipelines.",
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "Go",
+        "Python",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Platforms",
+      "items": [
+        "Apache Airflow",
+        "Apache Flink",
+        "Apache Kafka",
+        "dbt",
+        "Snowflake"
+      ]
+    },
+    {
+      "category": "Practices",
+      "items": [
+        "Data Modeling",
+        "Stream Processing",
+        "Testing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Nordwind Analytics",
+      "role": "Senior Data Engineer",
+      "start": "2022-03",
+      "end": "Present",
+      "highlights": [
+        "Led the migration of batch ETL jobs to Apache Flink",
+        "Reduced pipeline latency from hours to minutes"
+      ]
+    },
+    {
+      "company": "Helix Retail Group",
+      "role": "Data Engineer",
+      "start": "2019-07",
+      "end": "2022-02",
+      "highlights": [
+        "Built a Kafka-based ingestion layer for 40+ store systems",
+        "Owned the dbt analytics layer used by the merchandising team"
+      ]
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "role": "Analytics Engineer",
+      "start": "2017-09",
+      "end": "2019-06",
+      "highlights": [
+        "Designed shipment tracking dashboards for regional operations",
+        "Automated weekly reporting with Apache Airflow"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technical University of Berlin",
+      "degree": "M.Sc.",
+      "field": "Data Science",
+      "start": 2018,
+      "end": 2020
+    },
+    {
+      "institution": "University of Tartu",
+      "degree": "B.Sc.",
+      "field": "Information Systems",
+      "start": 2013,
+      "end": 2017
+    }
+  ],
+  "projects": [
+    {
+      "name": "StreamGuard",
+      "year": 2024,
+      "description": "Real-time anomaly detection for event streams.",
+      "technologies": [
+        "Apache Flink",
+        "Apache Kafka",
+        "Python"
+      ],
+      "repo": "https://github.com/nadiapetrova/streamguard"
+    },
+    {
+      "name": "LogLine",
+      "year": 2023,
+      "description": "Log parsing CLI for structured application logs.",
+      "technologies": [
+        "Docker",
+        "Go"
+      ],
+      "repo": "https://github.com/nadiapetrova/logline"
+    },
+    {
+      "name": "dbt Retail Kit",
+      "year": 2022,
+      "description": "Reusable dbt package with retail revenue and inventory metrics.",
+      "technologies": [
+        "dbt",
+        "Snowflake",
+        "SQL"
+      ],
+      "repo": "https://github.com/nadiapetrova/dbt-retail-kit"
+    },
+    {
+      "name": "Ferry Forecast",
+      "year": 2022,
+      "description": "Demand forecasting pipeline for a regional ferry operator.",
+      "technologies": [
+        "Apache Airflow",
+        "PostgreSQL",
+        "Python"
+      ],
+      "repo": "https://github.com/nadiapetrova/ferry-forecast"
+    },
+    {
+      "name": "Metric Loom",
+      "year": 2021,
+      "description": "Metric definition service that serves governed KPIs over HTTP.",
+      "technologies": [
+        "Docker",
+        "Go",
+        "Redis"
+      ],
+      "repo": "https://github.com/nadiapetrova/metric-loom"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google Cloud",
+      "year": 2023
+    },
+    {
+      "name": "dbt Analytics Engineering Certification",
+      "issuer": "dbt Labs",
+      "year": 2022
+    },
+    {
+      "name": "Confluent Certified Developer for Apache Kafka",
+      "issuer": "Confluent",
+      "year": 2021
+    }
+  ]
+}

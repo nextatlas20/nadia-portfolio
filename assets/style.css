@@ -1,0 +1,117 @@
+/* Stylesheet for the Nadia Petrova portfolio website. */
+
+:root {
+  --ink: #16202b;
+  --muted: #52606d;
+  --accent: #1f6feb;
+  --background: #f5f7fa;
+  --surface: #ffffff;
+  --border: #d9e2ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--background);
+}
+
+.site-header {
+  background-color: #12263f;
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1.5rem;
+}
+
+.site-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2.4rem;
+  letter-spacing: 0.02em;
+}
+
+.site-header .professional-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #bcd4f6;
+}
+
+.site-header .location {
+  margin: 0 0 1.25rem;
+  color: #dbe4ee;
+}
+
+.site-header .summary {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #eef4fa;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+section {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  color: #12263f;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact-list li {
+  margin-bottom: 0.5rem;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 1rem 2.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
